@@ -1,0 +1,20 @@
+101|Saad Raza|Computer Science|4|03183787485
+102|Qadir|BSSE|4|0311111111111
+103|Ali Ahmed|Software Engineering|3|03001234567
+104|Ahmed Khan|Computer Science|2|03012345678
+105|Usman Ali|BSSE|5|03123456789
+106|Hassan Raza|BSCS|4|03211234567
+107|Bilal Ahmed|BSSE|6|03009876543
+108|Hamza Khan|Computer Science|3|03156789012
+109|Abdullah|Software Engineering|2|03098765432
+110|Umar Farooq|BSCS|4|03219876543
+111|Zain Ali|BSSE|5|03012349876
+112|Ahsan Raza|Computer Science|6|03123456780
+113|Danish|BSSE|3|03211239876
+114|Talha Ahmed|BSCS|2|03098761234
+115|Shahzaib|Software Engineering|4|03187654321
+116|Hamza Ali|BSSE|7|03011223344
+117|Saad Ahmed|Computer Science|5|03199887766
+118|Fahad Khan|BSCS|3|03234567890
+119|Muneeb|BSSE|4|03055667788
+120|Rizwan Ali|Software Engineering|6|03122334455
